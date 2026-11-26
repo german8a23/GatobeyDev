@@ -1,3 +1,4 @@
+
 import Image from "next/image";
 import Link from "next/link";
 import LogoGatoPresentacion from "../../public/assets/images/logo-gato-presentacion.png";
@@ -78,7 +79,7 @@ export default function Page() {
               {/* CAT */}
               <div className="absolute right-0 top-1/2 z-10 -translate-y-1/2">
 
-                <div className="relative overflow-hidden  border-4 bg-amber-400 p-5 shadow-[12px_12px_0px_#111827] sm:p-7">
+                <div className="relative overflow-hidden border-4 bg-amber-400 p-5 shadow-[12px_12px_0px_#111827] sm:p-7">
 
                   <div className="rounded-[2.5rem] bg-white p-5 sm:p-7">
 
@@ -230,7 +231,7 @@ export default function Page() {
               <h3
                 className={`mb-3 text-2xl font-bold ${RyeStyle.className}`}
               >
-                Let's Talk
+                Let&apos;s Talk
               </h3>
 
               <p
@@ -317,7 +318,7 @@ export default function Page() {
           <p
             className={`mb-8 text-xl text-gray-800 ${vastShadow.className}`}
           >
-            Let's create a simple, professional website
+            Let&apos;s create a simple, professional website
             designed to help your customers find you online.
           </p>
 
@@ -325,7 +326,7 @@ export default function Page() {
             href="/contact"
             className={`inline-block rounded-lg border-3 border-gray-900 bg-gray-900 px-10 py-4 text-lg font-bold text-amber-300 transition-all duration-300 hover:scale-110 hover:shadow-2xl ${RyeStyle.className}`}
           >
-            Let's Talk About Your Website
+            Let&apos;s Talk About Your Website
           </Link>
 
         </div>
@@ -335,10 +336,3 @@ export default function Page() {
     </div>
   );
 }
-
-
-
-
-
-
-
