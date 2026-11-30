@@ -1,7 +1,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import LogoGatoPresentacion from "../../public/assets/images/logo-gato-presentacion.png";
+import LogoGatoPresentacion from "../../public/assets/images/gato-escritorio-presentacion.png";
 import { rye as RyeStyle, vastShadow } from "./fonts";
 
 export default function Page() {
@@ -79,9 +79,9 @@ export default function Page() {
               {/* CAT */}
               <div className="absolute right-0 top-1/2 z-10 -translate-y-1/2">
 
-                <div className="relative overflow-hidden border-4 bg-amber-400 p-5 shadow-[12px_12px_0px_#111827] sm:p-7">
+                <div className="relative overflow-hidden p-5 shadow-[12px_12px_0px_#111827] sm:p-7">
 
-                  <div className="rounded-[2.5rem] bg-white p-5 sm:p-7">
+                  <div className="rounded-[2.5rem] p-5 sm:p-7">
 
                     <Image
                       src={LogoGatoPresentacion}

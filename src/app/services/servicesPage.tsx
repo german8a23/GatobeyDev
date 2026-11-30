@@ -176,7 +176,7 @@ export default function ServicesPage() {
               <p
                 className={`mt-4 text-base leading-relaxed text-gray-600 dark:text-slate-400 ${vastShadow.className}`}
               >
-                Fast, professional websites built with WordPress. Perfect for companies and businesses that need a solid digital presence with easy content management.
+                Fast, professional websites. Perfect for companies and businesses that need a solid digital presence with easy content management.
               </p>
 
               <div className="mt-7 space-y-3 border-t border-gray-200 pt-6 dark:border-slate-800">
