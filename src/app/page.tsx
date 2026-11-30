@@ -77,7 +77,7 @@ export default function Page() {
             {/* RIGHT SIDE — CAT + CARDS */}
             <div className="relative min-h-[250px]">
               {/* CAT */}
-              <div className="absolute left-1/2 top-1/2 z-10 -translate-x-1/2 -translate-y-1/2">
+              <div className="absolute top-1/2 z-10 -translate-y-1/2">
 
                 <div className="relative overflow-hidden p-5 sm:p-7">
 
