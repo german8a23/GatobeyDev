@@ -79,15 +79,15 @@ export default function Page() {
               {/* CAT */}
               <div className="absolute right-0 top-1/2 z-10 -translate-y-1/2">
 
-                <div className="relative overflow-hidden p-5 shadow-[12px_12px_0px_#111827] sm:p-7">
+                <div className="relative overflow-hidden p-5 sm:p-7">
 
                   <div className="rounded-[2.5rem] p-5 sm:p-7">
 
                     <Image
                       src={LogoGatoPresentacion}
                       alt="TocheDev cat"
-                      width={520}
-                      height={520}
+                      width={540}
+                      height={540}
                       priority
                       className="h-auto w-[250px] object-contain sm:w-[330px] lg:w-[390px]"
                     />
