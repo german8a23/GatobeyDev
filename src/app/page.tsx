@@ -77,7 +77,7 @@ export default function Page() {
             {/* RIGHT SIDE — CAT + CARDS */}
             <div className="relative min-h-[250px]">
               {/* CAT */}
-              <div className="absolute right-0 top-1/2 z-10 -translate-y-1/2">
+              <div className="absolute left-1/2 top-1/2 z-10 -translate-x-1/2 -translate-y-1/2">
 
                 <div className="relative overflow-hidden p-5 sm:p-7">
 
@@ -89,7 +89,7 @@ export default function Page() {
                       width={540}
                       height={540}
                       priority
-                      className="h-auto w-[250px] object-contain sm:w-[330px] lg:w-[390px]"
+                      className="h-auto w-[300px] object-contain drop-shadow-2xl sm:w-[330px] lg:w-[390px]"
                     />
 
                   </div>
